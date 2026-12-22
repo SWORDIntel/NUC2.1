@@ -758,7 +758,7 @@ Contributions welcome! Key areas:
 
 ## License
 
-**Current first-party release:** SWORD Restricted Source Licence v1.1 (SRSL-1.1), including the out-of-tree kernel drivers and Rust workspace. See [LICENSE](LICENSE) and [licensing and compatibility notes](docs/SRSL_MIGRATION.md).
+**Current first-party release:** SWORD Restricted Source Licence v1.2 (SRSL-1.2), including the out-of-tree kernel drivers and Rust workspace. See [LICENSE](LICENSE) and [licensing and compatibility notes](docs/SRSL_MIGRATION.md).
 
 Earlier distributions carried GPL-2.0 kernel-driver and MIT OR Apache-2.0 Rust grants; any rights validly granted under those terms remain effective for those earlier copies. The new proprietary kernel-module declarations can taint the running kernel and prevent linking to GPL-only symbols. Validate against your target kernel before deployment.
 
@@ -845,4 +845,4 @@ Earlier distributions carried GPL-2.0 kernel-driver and MIT OR Apache-2.0 Rust g
 
 ## License
 
-Original SWORD-owned NUC2.1 source in this revision is offered under **SRSL-1.1**, a source-available (not OSI open-source) licence. Commercial use requires a separately executed agreement. The previous licence text is archived in [LICENSES/SRSL-1.0.txt](LICENSES/SRSL-1.0.txt). Historical GPL/MIT/Apache rights for already issued copies and independent third-party components remain intact. See [LICENSE](LICENSE) and [licensing notes](docs/SRSL_MIGRATION.md).
+Original SWORD-owned NUC2.1 source in this revision is offered under **SRSL-1.2**, a source-available (not OSI open-source) licence. Commercial use requires a separately executed agreement. The previous licence text is archived in [LICENSES/SRSL-1.0.txt](LICENSES/SRSL-1.0.txt). Historical GPL/MIT/Apache rights for already issued copies and independent third-party components remain intact. See [LICENSE](LICENSE) and [licensing notes](docs/SRSL_MIGRATION.md).
