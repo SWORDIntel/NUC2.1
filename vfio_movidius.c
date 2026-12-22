@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: LicenseRef-SRSL-1.1 */
+/* SPDX-License-Identifier: LicenseRef-SRSL-1.2 */
 #include <linux/module.h>
 #include <linux/kernel.h>
 #include <linux/platform_device.h>

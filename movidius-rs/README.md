@@ -392,7 +392,7 @@ Key areas for contribution:
 
 ## License
 
-SRSL-1.1 (LicenseRef-SRSL-1.1); previous valid MIT/Apache-2.0 grants for older copies are unaffected
+SRSL-1.2 (LicenseRef-SRSL-1.2); previous valid MIT/Apache-2.0 grants for older copies are unaffected
 
 ## Acknowledgments
 
